@@ -150,7 +150,7 @@ US 03.01.01
         so it does have some value other than convenience
         Interacts with the QR reading features, uploading of trial, and experiments
     Estimated Story Points: 
-        7: Home->Search Experiments->Select Experiment->Experiment Home->QR Menu->Generated QR Code->Print Fragment
+        7: Home->Search Experiments->Select Experiment->Experiment Home->QR Menu->Generated QR Code Fragment
     Risk Level: 
         Low
     Status: 
@@ -172,7 +172,7 @@ US 03.03.01
         Given that QR codes already exist, this is features simply enriches choice which is a matter of convenience
         Interacts with barcode reading, uploading of trials, and experiments
     Estimated Story Points: 
-        7: Home->Search Experiments->Select Experiment->Experiment Home->QR Menu->Generated Barcode->Print Fragment
+        7: Home->Search Experiments->Select Experiment->Experiment Home->QR Menu->Generated Barcode Fragment
     Risk Level: 
         Low
     Status: 
