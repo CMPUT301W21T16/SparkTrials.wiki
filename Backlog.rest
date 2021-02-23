@@ -100,7 +100,7 @@ US 01.09.01
         so considering that these will be the first summary tools implemented, it is pretty important that they be implemented early.
         However, it is not vital to the functionality of the app
     Estimated Story Points: 5: 
-        Home->Search Experiments->Select Experiment->Experiment Home->Stats
+        5: Home->Search Experiments->Select Experiment->Experiment Home->Stats
     Risk Level: 
         Medium
     Status: 
@@ -172,7 +172,7 @@ US 03.03.01
         Given that QR codes already exist, this is features simply enriches choice which is a matter of convenience
         Interacts with barcode reading, uploading of trials, and experiments
     Estimated Story Points: 
-        Home->Search Experiments->Select Experiment->Experiment Home->QR Menu->Generated Barcode->Print Fragment
+        7: Home->Search Experiments->Select Experiment->Experiment Home->QR Menu->Generated Barcode->Print Fragment
     Risk Level: 
         Low
     Status: 
@@ -196,7 +196,7 @@ US 04.02.01
         Since 04.01.01 depends on this feature, 04.02.01 is just as important and for the same reasons as 04.01.01
         Interacts with 04.01 and 04.03
     Estimated Story Points: 
-        Home->Profile Page->Edit Information Fragment
+        3: Home->Profile Page->Edit Information Fragment
     Risk Level: 
         Medium
     Status: 
