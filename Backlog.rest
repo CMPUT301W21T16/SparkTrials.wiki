@@ -1,4 +1,5 @@
 Backlog for Group 16
+If you're wondering what each category means, here's the profs answer: https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1661948
 
 US 01.01.01
     Rationale: Gives users ability to publish experiments.
