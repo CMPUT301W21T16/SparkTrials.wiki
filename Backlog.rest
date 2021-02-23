@@ -6,10 +6,10 @@ US 01.01.01
         Necessary in order to have experiments for other users to experiment with
         Description is vital to give experimenters an idea as to what the experiment is about
         Region may be important to experiment, for example an owner may wish to dictate the location that the experiment is conducted at
-        There are a multitide of reasons why an owner may specify a certain amount of trials be performed, so granting this feature is useful
+        There are a multitude of reasons why an owner may specify a certain amount of trials be performed, so granting this feature is useful
         There is a lot of interaction between this feature and any feature that involves finding experiments, or making trials
     Estimated Story Points: 
-        2: Home->Publish Experiment Fragment
+        3: Home->Owned Experiments->Publish Experiment Fragment
     Risk Level: 
         High
     Status: 
