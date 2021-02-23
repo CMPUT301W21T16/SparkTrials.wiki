@@ -24,8 +24,8 @@ US 01.02.01
     
 US 01.03.01
     Rationale: If an owner is satisfied with their experiment, they should be able to end the experiment while keeping the results available
-    Not vital for the app to run, but it would be very preferable to prevent new trials from being submitted while keeping the experiment results available
-    Interacts with the feature of creating trials and scanning QR codes for an experiment, by blocking those features on this experiment
+        Not vital for the app to run, but it would be very preferable to prevent new trials from being submitted while keeping the experiment results available
+        Interacts with the feature of creating trials and scanning QR codes for an experiment, by blocking those features on this experiment
     Estimated Story Points: 5: Home->Owned Experiments->Experiment Home->Admin Home->End Experiment Confirmation Fragment
     Risk Level: Medium
     Status: In Progress
