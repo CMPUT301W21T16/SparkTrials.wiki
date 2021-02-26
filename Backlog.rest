@@ -9,7 +9,7 @@ US 01.01.01
         There are a multitude of reasons why an owner may specify a certain amount of trials be performed, so granting this feature is useful
         There is a lot of interaction between this feature and any feature that involves finding experiments, or making trials
     Estimated Story Points: 
-        3: Home->Owned Experiments->Publish Experiment Fragment
+        3: Home->Publish Experiment
     Risk Level: 
         High
     Status: 
@@ -21,7 +21,7 @@ US 01.02.01
         Not necessary at all since US 01.03.01 exists, but is still a useful refinement of available features
         Interacts with any feature that accesses or interacts with experiments, since this feature will remove the experiment from existence
     Estimated Story Points: 
-        5: Home->Owned Experiments->Experiment Home->Admin Home->Unpublish Experiment Confirmation Fragment
+        5: Home->View Experiment->Admin Tab->Unpublish Experiment Button
     Risk Level: 
         Low
     Status: 
@@ -32,7 +32,7 @@ US 01.03.01
         Not vital for the app to run, but it would be very preferable to prevent new trials from being submitted while keeping the experiment results available
         Interacts with the feature of creating trials and scanning QR codes for an experiment, by blocking those features on this experiment
     Estimated Story Points: 
-        5: Home->Owned Experiments->Experiment Home->Admin Home->End Experiment Confirmation Fragment
+        5: Home->View Experiment->Admin Tab->End Experiment Button
     Risk Level:    
         Medium
     Status: 
@@ -43,7 +43,7 @@ US 01.04.01
         This simplifies searching for experiments, which is mostly a convenience measure - not crucial at all
         Interacts with the search feature by providing an alternative, and interacts with experiments by providing quick access to them
     Estimated Story Points: 
-        5: Home->Search Experiments->Select Experiment->Experiment Home->Subscription Confirmation Fragment
+        5: Home->View Experiment->Action Tab
     Risk Level: 
         Low
     Status: 
@@ -54,7 +54,7 @@ US 01.05.01
         This feature is fundamental for the app to work. If people cannot upload their trials then no experiments can be held
         This feature ineracts with any of the features that depend on trials such as stats, plots, geolocation etc.
     Estimated Story Points: 
-        6: Home->Search Experiments->Select Experiment->Experiment Home->Trials Menu->Add Trial Menu
+        6: Home->View Experiment->Action Tab->Upload Trials Button
     Risk Level: 
         High
     Status: 
@@ -65,7 +65,7 @@ US 01.06.01
         Not vital to the functionality of the app, and info can be mostly gleaned from the descriptive statistics already provided
         Interacts with the other descriptive statistics and the trials used to collect form the histograms
     Estimated Story Points: 
-        5: Home->Search Experiments->Select Experiment->Experiment Home->Stats
+        5: Home->View Experiment->Statistics Tab
     Risk Level: 
         Low
     Status: 
@@ -76,7 +76,7 @@ US 01.07.01
         Not vital to the functionality of the app, and info can be mostly gleaned from the descriptive statistics already provided
         Interacts with the other descriptive statistics and the trials used to collect form the plots
     Estimated Story Points:    
-        5: Home->Search Experiments->Select Experiment->Experiment Home->Stats
+        5: Home->View Experiment->Statistics Tab
     Risk Level: 
         Low
     Status: 
@@ -88,7 +88,7 @@ US 01.08.01
         This functionality is fairly important to the app since it gives owners more control over their data and prevents trolls
         Interacts with the descriptive statistics and plots when summarazing the data
     Estimated Story Points: 
-        6: Home->Owned Experiments->Experiment Home->Admin Home->Audit Log->Experiment Details Fragment
+        6: Home->View Experiment->Admin Tab->Individual Ignore Button
     Risk Level: 
         Medium
     Status: 
@@ -100,7 +100,7 @@ US 01.09.01
         so considering that these will be the first summary tools implemented, it is pretty important that they be implemented early.
         However, it is not vital to the functionality of the app
     Estimated Story Points: 5: 
-        5: Home->Search Experiments->Select Experiment->Experiment Home->Stats
+        5: Home->View Experiment->Statistics Tab
     Risk Level: 
         Medium
     Status: 
@@ -114,7 +114,7 @@ US 02.01.01
         without this feature will be extremely degraded for users that want to participate in trials that they don't understand fully
         This interacts with the answers feature and experiments
     Estimated Story Points: 
-        6: Home->Search Experiments->Select Experiment->Experiment Home->Forum->Make a Post
+        6: Home->View Experiment->Forum Tab->Ask Question Button
     Risk Level: 
         Medium
     Status: 
@@ -125,7 +125,7 @@ US 02.02.01
         Like questions, this feature is not vital to the app's core functionality, but it will still greatly improve some user's experience
         This interacts with the questions feature and experiments
     Estimated Story Points: 
-        7: Home->Search Experiments->Select Experiment->Experiment Home->Forum->Question Thread->Make a post
+        7: Home->View Experiment->Forum Tab->Forum Post->Add a Comment
     Risk Level: 
         Medium
     Status: 
@@ -137,7 +137,7 @@ US 02.03.01
         This is just as vital as questions/answers for the exact same reasons
         This interacts with questions, answers, and experiments
     Estimated Story Points: 
-        5: Home->Search Experiments->Select Experiment->Experiment Home->Forum
+        5: Home->View Experiment->Forum Tab->Forum Post
     Risk Level: 
         Medium
     Status: 
@@ -150,7 +150,7 @@ US 03.01.01
         so it does have some value other than convenience
         Interacts with the QR reading features, uploading of trial, and experiments
     Estimated Story Points: 
-        7: Home->Search Experiments->Select Experiment->Experiment Home->QR Menu->Generated QR Code Fragment
+        7: Home->View Experiment->Action Tab->Generated QR Code Button
     Risk Level: 
         Low
     Status: 
@@ -172,7 +172,7 @@ US 03.03.01
         Given that QR codes already exist, this is features simply enriches choice which is a matter of convenience
         Interacts with barcode reading, uploading of trials, and experiments
     Estimated Story Points: 
-        7: Home->Search Experiments->Select Experiment->Experiment Home->QR Menu->Generated Barcode Fragment
+        7: Home->View Experiment->Action Tab->Scan Bar Code(not yet implemented)
     Risk Level: 
         Low
     Status: 
@@ -185,7 +185,7 @@ US 04.01.01
         not impacting the core functionality of the app.
         Interacts with the other profile related features i.e. 04.02, 04.03
     Estimated Story Points: 
-        2: Home->Profile Page
+        2: Home->Profile Tab
     Risk Level: 
         Medium
     Status: 
@@ -196,7 +196,7 @@ US 04.02.01
         Since 04.01.01 depends on this feature, 04.02.01 is just as important and for the same reasons as 04.01.01
         Interacts with 04.01 and 04.03
     Estimated Story Points: 
-        3: Home->Profile Page->Edit Information Fragment
+        3: Home->Profile Tab->Edit Information Fragment
     Risk Level: 
         Medium
     Status: 
@@ -209,7 +209,7 @@ US 04.03.01
     Estimated Story Points: 
         3: Home->Search Experiments->Profile Page
         OR
-        6: Home->Search Experiments->Select Experiment->Experiment Home->Forum->Profile Page
+        6: Home->Subscribed Experiments->User Tag->Profile Page
     Risk Level: 
         Medium
     Status:    
@@ -222,7 +222,7 @@ US 05.01.01
         With the expectation of a mass amount of experiments, this feature is crucial in allowing people to find certain experiments
         Interacts with experiments
     Estimated Story Points: 
-        2: Home->Search Experiments
+        2: Home->Search Tab
     Risk Level: 
         High
     Status: 
@@ -233,7 +233,7 @@ US 05.02.01
         With the alternative being no presented information, this feature is fundamental for allowing people to find their intended experiment
         Interacts with experiments and any feature that involves selection of experiment
     Estimated Story Points: 
-        3: Home->Search Experiments->Select Experiment
+        3: Home->Search Tab
     Risk Level: 
         High
     Status: 
@@ -259,7 +259,7 @@ US 06.02.01
         Also valuable for creating a map on experiments that aren't dependent on geo-location.
         Interacts with geo-location dependent experiments, warning about geo-location dependent experiments, and geo-location maps
     Estimated Story Points: 
-        6: Home->Search Experiments->Select Experiment->Experiment Home->Trials Menu->Add Trial Menu
+        6: Home->View Experiment->Action Tab->Add Geo-location(not yet implemented)
     Risk Level: 
         High
     Status: 
@@ -271,7 +271,7 @@ US 06.03.01
         This is not important to core functionality, but does provide helpful information that may save people some time and
         prevent unintentional location sharing
     Estimated Story Points: 
-        5: Home->Search Experiments->Select Experiment->Experiment Home->Subscription Confirmation Fragment
+        5: Home->Search Tab->View Experiment->Subscription Confirmation Fragment
     Risk Level: 
         Medium
     Status: 
@@ -282,7 +282,7 @@ US 06.04.01
         Not necessary, since coordinates will be provided but will help with ease of access and convenience significantly.
         Interacts with the other geo-location features
     Estimated Story Points: 
-        5: Home->Search Experiments->Select Experiment->Experiment Home->Geolocation Map
+        5: Home->View Experiment->Location Tab->Geolocation Map
     Risk Level: 
         Medium
     Status: 
