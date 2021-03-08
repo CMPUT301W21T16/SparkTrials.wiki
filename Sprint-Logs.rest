@@ -10,6 +10,7 @@ Sprint 1: March 8 - March 13
             - Search Fragment
                 - Don't implement the search yet - just have a list of experiments
             - Publish Experiment Fragment
+                - Leave region for later. For now, simply take a lat/lon pair
             - Experiment Activity
                 - Have a quick display of an experiment's attributes - no interaction yet though
         - Implement Basic UI:
@@ -26,6 +27,7 @@ Sprint 1: March 8 - March 13
             - Me
             - Search
             - Publishing Experiment
+                - Don't worry about google maps API just yet
             
             
 
