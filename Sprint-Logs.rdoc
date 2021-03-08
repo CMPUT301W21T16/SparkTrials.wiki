@@ -1,0 +1,32 @@
+Sprint 1
+    Tasks
+        - Setup the framework for ALL classes
+        - Build javadocs for each fragment/activity/view below
+        - Implement Code:
+            - Main Activity
+                - Setting up ID
+            - Main Home Fragment
+            - Me Fragment
+            - Search Fragment
+                - Don't implement the search yet - just have a list of experiments
+            - Publish Experiment Fragment
+            - Experiment Activity
+                - Have a quick display of an experiment's attributes - no interaction yet though
+        - Implement Basic UI:
+            - Bottom Navigation Bar
+            - Top Navigation bar
+            - Main Home
+            - Me
+            - Search
+            - Publish Experiment
+            - Experiment Home
+                - Very rudimentary, just for testing/visual purposes
+        - Build Tests for:
+            - Main Home
+            - Me
+            - Search
+            - Publishing Experiment
+            
+            
+
+
