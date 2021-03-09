@@ -1,33 +1,34 @@
 Sprint 1: March 8 - March 13
     Tasks
-        - Setup the framework for ALL classes
+        - Setup the framework for ALL classes - Tomas
         - Build javadocs for each fragment/activity/view below
         - Implement Code:
-            - Main Activity
+            - Main Activity - Philip
                 - Setting up ID
-            - Main Home Fragment
-            - Me Fragment
-            - Search Fragment
+            - Main Home Fragment - Mohammad
+            - Me Fragment - Alex
+            - Search Fragment - Firas
                 - Don't implement the search yet - just have a list of experiments
-            - Publish Experiment Fragment
+            - Publish Experiment Fragment - Karim
                 - Leave region for later. For now, simply take a lat/lon pair
-            - Experiment Activity
+            - Experiment Activity - Matthew
                 - Have a quick display of an experiment's attributes - no interaction yet though
+            - Firebase Experiment upload/download - Matthew
         - Implement Basic UI:
-            - Bottom Navigation Bar
-            - Top Navigation bar
-            - Custom List for Experiments
-            - Main Home
-            - Me
-            - Search
-            - Publish Experiment
-            - Experiment Home
+            - Bottom Navigation Bar - Done
+            - Top Navigation bar - Philip
+            - Custom List for Experiments - Firas
+            - Main Home - Mohammad
+            - Me - Alex
+            - Search - Firas
+            - Publish Experiment - Karim
+            - Experiment Home - Matthew
                 - Very rudimentary, just for testing/visual purposes
         - Build Tests for:
-            - Main Home
-            - Me
-            - Search
-            - Publishing Experiment
+            - Main Home - Mohammad
+            - Me - Alex
+            - Search - Firas
+            - Publishing Experiment - Karim
                 - Don't worry about google maps API just yet
             
             
