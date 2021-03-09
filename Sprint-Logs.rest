@@ -16,6 +16,7 @@ Sprint 1: March 8 - March 13
         - Implement Basic UI:
             - Bottom Navigation Bar
             - Top Navigation bar
+            - Custom List for Experiments
             - Main Home
             - Me
             - Search
