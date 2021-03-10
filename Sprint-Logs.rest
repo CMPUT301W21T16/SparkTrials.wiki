@@ -14,7 +14,7 @@ Sprint 1: March 8 - March 13
             - Experiment Activity - Matthew
                 - Have a quick display of an experiment's attributes - no interaction yet though
             - Firebase Experiment upload/download - Matthew
-            - Experiment, Profile, Trials classes
+            - Experiment, Profile, Trials classes - Tomas
         - Implement Basic UI:
             - Bottom Navigation Bar - Done
             - Top Navigation bar - Philip
@@ -31,7 +31,7 @@ Sprint 1: March 8 - March 13
             - Search - Firas
             - Publishing Experiment - Karim
                 - Don't worry about google maps API just yet
-            - Experiment, Profiles, Trials
+            - Experiment, Profiles, Trials - Tomas
             
             
 
