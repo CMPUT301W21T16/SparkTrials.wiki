@@ -1,3 +1,32 @@
+Sprint 2: March 13 - March 19
+    Tasks
+        - Build javadocs for ALL code you write!
+        - Finish Incomplete Tasks
+            - Karim:
+            - Firas:
+            - Philip:
+            - Matthew:
+            - Mohammad:
+            - Alex:
+        - TA Reviews
+            - Fix UML
+                - Remove multiple associations between same classes
+                - Remove associations where aggregations/compositions already exist
+                - Simplify as much as possible otherwise
+            - Spruce up Story Boards
+                - Add 1 sentence descriptors to each panel
+        - Experiment UI
+            - Experiment Tabs
+            - Trials
+                - Adding trials
+            - Stats
+                - Descriptive Statistics
+                - Histogram/Plots
+            - Admin Tab
+                - End/Delete experiment
+                - Listview of submitted trials
+
+
 Sprint 1: March 8 - March 13
     Tasks
         - Setup the framework for ALL classes - Tomas
