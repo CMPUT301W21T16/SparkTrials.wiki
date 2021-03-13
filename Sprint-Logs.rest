@@ -17,7 +17,7 @@ Sprint 2: March 13 - March 19
                 - Add 1 sentence descriptors to each panel
         - Firebase Manager - Philip
         - Experiment Code/UI
-            - Subscription - ?
+            - Subscription - Tomas
             - Experiment Tabs - Tomas
                 - Leave Forum/Location tab empty for now
             - Trials Tab - Karim/Firas
