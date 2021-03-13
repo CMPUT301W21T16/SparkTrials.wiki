@@ -2,34 +2,49 @@ Sprint 2: March 13 - March 19
     Tasks
         - Build javadocs for ALL code you write!
         - Finish Incomplete Tasks
-            - Karim:
-            - Firas:
-            - Philip:
-            - Matthew:
-            - Mohammad:
-            - Alex:
+            - Karim: tests
+            - Firas: tests
+            - Philip: tests, top navigation bar, passing UID to fragments
+            - Matthew: starting new experiment activity
+            - Mohammad: finishing Home code, tests
+            - Alex: finishing Me code, tests
         - TA Reviews
-            - Fix UML
+            - Fix UML - Tomas
                 - Remove multiple associations between same classes
                 - Remove associations where aggregations/compositions already exist
                 - Simplify as much as possible otherwise
-            - Spruce up Story Boards
+            - Spruce up Story Boards - Alex
                 - Add 1 sentence descriptors to each panel
-        - Experiment UI
-            - Experiment Tabs
-            - Trials
-                - Adding trials
-            - Stats
+        - Experiment Code/UI
+            - Subscription
+            - Experiment Tabs - Tomas
+                - Leave Forum/Location tab empty for now
+            - Trials Tab -2 people
+                - Check which type of experiment and present appropriate Trial menu
+                    - Count
+                    - Integer Count
+                    - Binomial
+                    - Measurement
+                - Distinction between uploaded trials and not uploaded trials
+            - Stats Tab - 1 person
                 - Descriptive Statistics
                 - Histogram/Plots
-            - Admin Tab
+            - Admin Tab - 1 person
                 - End/Delete experiment
-                - Listview of submitted trials
+                - ListView of submitted trials
+        - Model Classes
+            - Add Experiment support for blacklists of users - Tomas
+            - Add Experiment support for descriptive statistics - Tomas
+            - Add Profile support for subscriptions - Tomas
+            - Build Forum classes
+                - Post, Question, Answer
+            - Build GeoMap class (Google Maps API) - 1 person
+            - Build Histogram/Plot class - 1 person
 
 
 Sprint 1: March 8 - March 13
     Tasks
-        - Setup the framework for ALL classes - Tomas
+        - Setup the framework for classes - Tomas
         - Build javadocs for each fragment/activity/view below
         - Implement Code:
             - Main Activity - Philip
