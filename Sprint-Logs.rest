@@ -34,7 +34,7 @@ Sprint 2: March 13 - March 19
                 - ListView of submitted trials
         - Model Classes
             - Add Experiment support for blacklists of users - Tomas
-            - Add Experiment support for descriptive statistics - Tomas
+            - Add Experiment support for descriptive statistics
             - Add Profile support for subscriptions - Tomas
             - Build Forum classes
                 - Post, Question, Answer
