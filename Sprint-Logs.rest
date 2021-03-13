@@ -2,12 +2,12 @@ Sprint 2: March 13 - March 19
     Tasks
         - Build javadocs for ALL code you write!
         - Finish Incomplete Tasks
-            - Karim: tests
-            - Firas: tests
-            - Philip: tests, top navigation bar, passing UID to fragments
+            - Karim: tests - 3hrs
+            - Firas: tests - one day
+            - Philip: tests - 3hrs
             - Matthew: starting new experiment activity
             - Mohammad: finishing Home code, tests
-            - Alex: finishing Me code, tests
+            - Alex: tests - one day
         - TA Reviews
             - Fix UML - Tomas
                 - Remove multiple associations between same classes
@@ -15,31 +15,32 @@ Sprint 2: March 13 - March 19
                 - Simplify as much as possible otherwise
             - Spruce up Story Boards - Alex
                 - Add 1 sentence descriptors to each panel
+        - Firebase Manager - Philip
         - Experiment Code/UI
-            - Subscription
+            - Subscription - ?
             - Experiment Tabs - Tomas
                 - Leave Forum/Location tab empty for now
-            - Trials Tab -2 people
+            - Trials Tab - Karim/Firas
                 - Check which type of experiment and present appropriate Trial menu
                     - Count
                     - Integer Count
                     - Binomial
                     - Measurement
                 - Distinction between uploaded trials and not uploaded trials
-            - Stats Tab - 1 person
+            - Stats Tab - Alex
                 - Descriptive Statistics
                 - Histogram/Plots
-            - Admin Tab - 1 person
+            - Admin Tab - Matthew/Mohammad
                 - End/Delete experiment
                 - ListView of submitted trials
         - Model Classes
             - Add Experiment support for blacklists of users - Tomas
-            - Add Experiment support for descriptive statistics
+            - Add Experiment support for descriptive statistics - Alex
             - Add Profile support for subscriptions - Tomas
-            - Build Forum classes
+            - Build Forum classes - Matthew/Mohammad
                 - Post, Question, Answer
-            - Build GeoMap class (Google Maps API) - 1 person
-            - Build Histogram/Plot class - 1 person
+            - Build GeoMap class (Google Maps API) - Matthew/Mohammad
+            - Build Histogram/Plot class - Alex
 
 
 Sprint 1: March 8 - March 13
