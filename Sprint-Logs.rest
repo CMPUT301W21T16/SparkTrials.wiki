@@ -30,16 +30,16 @@ Sprint 2: March 13 - March 19
             - Stats Tab - Alex
                 - Descriptive Statistics
                 - Histogram/Plots
-            - Admin Tab - Matthew/Mohammad
+            - Admin Tab - Matthew
                 - End/Delete experiment
                 - ListView of submitted trials
         - Model Classes
             - Add Experiment support for blacklists of users - Tomas
             - Add Experiment support for descriptive statistics - Alex
             - Add Profile support for subscriptions - Tomas
-            - Build Forum classes - Matthew/Mohammad
+            - Build Forum classes - Tomas
                 - Post, Question, Answer
-            - Build GeoMap class (Google Maps API) - Matthew/Mohammad
+            - Build GeoMap class (Google Maps API) - Mohammad
             - Build Histogram/Plot class - Alex
 
 
