@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301W21T16/SparkTrials/blob/main/doc/Story%20Boards/SparkTrials_StoryBoards.png?raw=true)
