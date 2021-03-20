@@ -13,7 +13,7 @@ US 01.01.01
     Risk Level: 
         High
     Status: 
-        In Progress
+        Complete
 
 US 01.02.01
     Rationale: If an owner of an experiment no longer wants that experiment to exist, they should have the capability to delete it completely
@@ -25,7 +25,7 @@ US 01.02.01
     Risk Level: 
         Low
     Status: 
-        In Progress
+        Complete
     
 US 01.03.01
     Rationale: If an owner is satisfied with their experiment, they should be able to end the experiment while keeping the results available
@@ -36,7 +36,7 @@ US 01.03.01
     Risk Level:    
         Medium
     Status: 
-        In Progress
+        Complete
     
 US 01.04.01
     Rationale: Users should be able to have a way for quick access to experiments, say to keep up on results or to upload trials
@@ -47,7 +47,7 @@ US 01.04.01
     Risk Level: 
         Low
     Status: 
-        In Progress
+        Complete
     
 US 01.05.01
     Rationale: Experimenters should be able to upload their results to the experiment
@@ -58,7 +58,7 @@ US 01.05.01
     Risk Level: 
         High
     Status: 
-        In Progress
+        Complete
     
 US 01.06.01
     Rationale: Providing histograms will provide easy to understand insights about the experiment
@@ -69,7 +69,7 @@ US 01.06.01
     Risk Level: 
         Low
     Status: 
-        In Progress
+        Complete
     
 US 01.07.01
     Rationale: Providing plots will provide easy to understand insights about the experiment
@@ -92,7 +92,7 @@ US 01.08.01
     Risk Level: 
         Medium
     Status: 
-        In Progress
+        Complete
     
 US 01.09.01
     Rationale: Providing descriptive statistics is quite valuable for summarizing data, which can then be used to draw inferences
@@ -104,7 +104,7 @@ US 01.09.01
     Risk Level: 
         Medium
     Status: 
-        In Progress
+        Complete
 
 
 US 02.01.01
@@ -189,7 +189,7 @@ US 04.01.01
     Risk Level: 
         Medium
     Status: 
-        In Progress
+        Complete
     
 US 04.02.01
     Rationale: If name and contact information are presented, then editing/customizing it is also expected
@@ -200,7 +200,7 @@ US 04.02.01
     Risk Level: 
         Medium
     Status: 
-        In Progress
+        Complete
     
 US 04.03.01
     Rationale: If profiles exist for communication between users, then of course a user should have a method available to them
@@ -226,7 +226,7 @@ US 05.01.01
     Risk Level: 
         High
     Status: 
-        In Progress
+        Complete
     
 US 05.02.01
     Rationale: This will aid people in finding an experiment that they want by providing some summary details of the experiment
@@ -237,7 +237,7 @@ US 05.02.01
     Risk Level: 
         High
     Status: 
-        In Progress
+        Complete
 
 
 US 06.01.01
@@ -251,7 +251,7 @@ US 06.01.01
     Risk Level: 
         High
     Status: 
-        In Progress
+        Complete
     
 US 06.02.01
     Rationale: Given that there exist experiments that require geo-locations, the ability to supply a geo-location is needed
@@ -263,7 +263,7 @@ US 06.02.01
     Risk Level: 
         High
     Status: 
-        In Progress
+        Complete
     
 US 06.03.01
     Rationale: Some experimenters may not be able to share their geo-location, may not want to share their geo-location
@@ -275,7 +275,7 @@ US 06.03.01
     Risk Level: 
         Medium
     Status: 
-        In Progress
+        Complete
     
 US 06.04.01
     Rationale: Useful for providing a pictorial/referential piece of information as to where a trial may be conducted
