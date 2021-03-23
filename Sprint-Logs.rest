@@ -15,16 +15,19 @@ Sprint 3: March 23 - March 29
             - Stats Tab: Plots - Alex
             - Map: Display user geolocations on map with different color than region - Firas
         - View other profiles
-            - Either a new activity or just a little information fragment
+            - New Activity - Firas
+            - Experiment List - Firas
+            - Admin - Matthew
+            - Forum - Philip
         - Forum
             - Ask questions - Philip
             - Answers - Philip
         - QR code
-            - Scanning
-            - Generation
+            - Scanning - Matthew
+            - Generation - Matthew
         - Static getProfile and getExperiment methods for experiment tabs - Tomas
-        
-
+        - Local trial storage + top navigation button - Mohammad
+        - UI Sprucing - Tomas
 
 Sprint 2: March 13 - March 19
     Tasks
