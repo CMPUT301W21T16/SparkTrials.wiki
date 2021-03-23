@@ -1,3 +1,31 @@
+Sprint 3: March 23 - March 29
+    Tasks
+        - Intent Tests of complete sections
+            - Experiment Activity - Tomas
+            - Home Page - Mohammad
+            - Me Fragment - Alex
+            - Main Activity - Philip
+            - Admin Tab - Matthew
+        - Unit Tests for complete sections
+            - FirebaseManager - Philip
+            - Forum classes - Tomas
+            - New Experiment methods - Tomas
+        - Finish Incomplete Tasks
+            - Action Tab: Trials list - Karim
+            - Stats Tab: Plots - Alex
+            - Map: Display user geolocations on map with different color than region - Firas
+        - View other profiles
+            - Either a new activity or just a little information fragment
+        - Forum
+            - Ask questions - Philip
+            - Answers
+        - QR code
+            - Scanning
+            - Generation
+        - Static getProfile and getExperiment methods for experiment tabs - Tomas
+        
+
+
 Sprint 2: March 13 - March 19
     Tasks
         - Build javadocs for ALL code you write!
