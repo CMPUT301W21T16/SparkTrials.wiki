@@ -7,7 +7,7 @@ Sprint 3: March 23 - March 29
             - Main Activity - Philip
             - Admin Tab - Matthew
         - Unit Tests for complete sections
-            - FirebaseManager - Philip
+            - FirebaseManager - Tomas
             - Forum classes - Tomas
             - New Experiment methods - Tomas
         - Finish Incomplete Tasks
