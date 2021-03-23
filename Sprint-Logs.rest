@@ -18,7 +18,7 @@ Sprint 3: March 23 - March 29
             - Either a new activity or just a little information fragment
         - Forum
             - Ask questions - Philip
-            - Answers
+            - Answers - Philip
         - QR code
             - Scanning
             - Generation
