@@ -2,8 +2,8 @@ Sprint 3: March 23 - March 29
     Tasks
         - Intent Tests of complete sections
             - Experiment Activity - Tomas
-            - Home Page - Mohammad
-            - Me Fragment - Alex
+            - Home Page - Karim
+            - Me Fragment - Karim
             - Admin Tab - Matthew
         - Unit Tests for complete sections
             - FirebaseManager - Tomas
