@@ -6,8 +6,8 @@ Sprint 4: April 1 - April 7
         - Codes
             - Creation - Matthew
             - Scanning - Matthew
-            - Bar codes
-        - Intent Testing - Karim
+            - Bar codes - Matthew
+        - Intent Testing - Karim/Firas
         - FirebaseManager Unit Tests - Karim
         - Drafts Topbar - Mohammad
         - New UML - Tomas
