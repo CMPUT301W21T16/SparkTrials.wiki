@@ -1,3 +1,21 @@
+Sprint 4: April 1 - April 7
+    Tasks
+        - Plots - Alex
+        - Histogram Bug Fix - Alex
+        - Forum - Philip
+        - Codes
+            - Creation - Matthew
+            - Scanning - Matthew
+            - Bar codes
+        - Intent Testing - Karim
+        - FirebaseManager Unit Tests - Karim
+        - Drafts Topbar - Mohammad
+        - New UML - Tomas
+        - Javadocs - Everyone
+        - Code Comments - Everyone
+        - UI Comments - Tomas
+        - UI Sprucing (Location/Statistics/Forum) - Tomas
+
 Sprint 3: March 23 - March 29
     Tasks
         - Intent Tests of complete sections
