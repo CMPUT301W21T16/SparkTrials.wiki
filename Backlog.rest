@@ -80,7 +80,7 @@ US 01.07.01
     Risk Level: 
         Low
     Status: 
-        In Progress
+        Complete
     
 US 01.08.01
     Rationale: As an owner, one should be able to observe and potentially discount some experimenter's trials. They may want to do this
@@ -118,7 +118,7 @@ US 02.01.01
     Risk Level: 
         Medium
     Status: 
-        In Progress
+        Complete
     
 US 02.02.01
     Rationale: If there are questions, of course people expect answers to those questions, so people should be able to answer them
@@ -129,7 +129,7 @@ US 02.02.01
     Risk Level: 
         Medium
     Status: 
-        In Progress
+        Complete
     
 US 02.03.01
     Rationale: Given that there are questions/answers, of course a user should be able to view them. Also allows users to check old questions
@@ -141,7 +141,7 @@ US 02.03.01
     Risk Level: 
         Medium
     Status: 
-        In Progress
+        Complete
 
 
 US 03.01.01
@@ -154,7 +154,7 @@ US 03.01.01
     Risk Level: 
         Low
     Status: 
-        In Progress
+        Complete
     
 US 03.02.01
     Rationale: For the same reasons as 03.01.01, this is useful and only marginally important. Note that for this to 
@@ -165,7 +165,7 @@ US 03.02.01
     Risk Level: 
         Low
     Status: 
-        In Progress
+        Complete
     
 US 03.03.01
     Rationale: Useful to those who wants to have the functionality offered by QR codes without using QR codes
@@ -176,7 +176,7 @@ US 03.03.01
     Risk Level: 
         Low
     Status: 
-        In Progress
+        Complete
     
 
 US 04.01.01
@@ -213,7 +213,7 @@ US 04.03.01
     Risk Level: 
         Medium
     Status:    
-        In Progress
+        Complete
 
 
 US 05.01.01
@@ -286,4 +286,4 @@ US 06.04.01
     Risk Level: 
         Medium
     Status: 
-        In Progress
+        Complete
