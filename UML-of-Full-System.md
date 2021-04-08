@@ -1,3 +1,5 @@
+# V4
+![](https://github.com/CMPUT301W21T16/SparkTrials/blob/main/doc/Diagrams/UML-Complete4.png)
 # V3
 ![](https://github.com/CMPUT301W21T16/SparkTrials/blob/main/doc/Diagrams/UML-Complete3.png)
 # V2
