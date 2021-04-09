@@ -1,1 +1,1 @@
-https://github.com/CMPUT301W21T16/SparkTrials/blob/main/doc/Story%20Boards/StoryBoardsFinal%20(1).png
+![](https://github.com/CMPUT301W21T16/SparkTrials/blob/main/doc/Story%20Boards/StoryBoardsFinal%20(1).png)
